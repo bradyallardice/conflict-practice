@@ -1,3 +1,7 @@
 line 1
+<<<<<<< HEAD
+line 2 from branch B
+=======
 line 2 from branch A
+>>>>>>> dc7e4152a10c804c6c60cfe767e049ddac9a72cc
 line 3
